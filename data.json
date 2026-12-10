@@ -4,31 +4,31 @@
       "name": "Wills site (v2)",
       "site": "https://willxxx7.github.io/hot-beans-web",
       "repo": "https://willxxx7.github.io/hot-beans-web/",
-      "score": 70,
+      "score": 91,
       "speedIndex": "2.0s",
-      "ttfb": "134ms",
+      "ttfb": "127ms",
       "avatar": "🧑‍💻",
       "dateAdded": "2026-01-31",
-      "lastTested": "2026-12-09",
+      "lastTested": "2026-12-10",
       "lastUpdated": "2026-01-31",
       "version": 2,
-      "previousScore": 77,
-      "speed": "2.3s"
+      "previousScore": 70,
+      "speed": "2.6s"
     },
     {
       "name": "Wills site",
       "site": "https://willxxx7.github.io/hot-beans-web",
       "repo": "https://willxxx7.github.io/hot-beans-web/",
-      "score": 74,
+      "score": 85,
       "speedIndex": "1.7s",
-      "ttfb": "348ms",
+      "ttfb": "339ms",
       "avatar": "🧑‍💻",
       "dateAdded": "2026-01-31",
-      "lastTested": "2026-12-09",
+      "lastTested": "2026-12-10",
       "lastUpdated": "2026-01-31",
       "version": 55,
-      "previousScore": 73,
-      "speed": "1.8s"
+      "previousScore": 74,
+      "speed": "2.1s"
     }
   ],
   "pending": [],
@@ -36,7 +36,7 @@
   "totalEntries": 3,
   "publishedBy": "Teacher",
   "publishedAt": "2026-01-31T04:32:50.053Z",
-  "lastChecked": "2026-12-09T17:50:10.790Z",
+  "lastChecked": "2026-12-10T07:07:50.253Z",
   "totalStudents": 2,
-  "lastTested": "2026-12-09T17:50:10.857Z"
+  "lastTested": "2026-12-10T07:07:50.305Z"
 }
